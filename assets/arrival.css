@@ -1,0 +1,87 @@
+.arrival {
+  padding: clamp(3rem, 7vw, 6rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+.arrival .arrival-heading { margin-bottom: 2rem; }
+.arrival .arrival-heading h2 { margin-bottom: 0; }
+.arrival-views { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+.arrival-views h3 {
+  font: normal clamp(1.35rem, 3vw, 2rem)/1.2 Georgia, serif;
+  color: var(--wine);
+  margin: 0 0 .8rem;
+}
+.arrival-figure { margin: 0; min-width: 0; }
+.arrival-drawing {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--photo-radius);
+  box-shadow: var(--photo-shadow);
+  background: var(--paper);
+}
+.arrival-drawing img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+.arrival-pins { position: absolute; inset: 0; pointer-events: none; }
+.arrival-bing { --arrival-color: var(--teal); }
+.arrival-bend { --arrival-color: #8a492f; }
+.arrival-pin, .arrival-keymark {
+  display: inline-grid;
+  align-content: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 2px solid #fffbf0;
+  border-radius: 50%;
+  background: var(--arrival-color);
+  color: #fff;
+  font: 700 .8rem/1 system-ui, sans-serif;
+}
+.arrival-pin {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: translate(-50%, -50%);
+}
+.arrival-figure figcaption {
+  margin-top: .7rem;
+  color: var(--muted);
+  font: 400 .92rem/1.6 system-ui, sans-serif;
+}
+.arrival-aerial-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.35fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.4rem);
+}
+.arrival-key { display: grid; gap: 1.25rem; }
+.arrival-keygroup { border-top: 1px solid var(--line); padding-top: .85rem; }
+.arrival-keygroup h4 {
+  font: normal 1.3rem/1.25 Georgia, serif;
+  color: var(--wine);
+  margin: 0 0 .55rem;
+}
+.arrival-keygroup ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 400 1rem/1.45 system-ui,sans-serif;
+}
+.arrival-keygroup li {
+  display: grid;
+  grid-template-columns: 1.6rem 1fr;
+  align-items: center;
+  gap: .42rem;
+  margin: .44rem 0;
+}
+@media (max-width: 740px) {
+  .arrival-aerial-layout { grid-template-columns: 1fr; }
+  .arrival-key { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem; }
+  .arrival-pin { width: 1.24rem; height: 1.24rem; font-size: .68rem; border-width: 1.5px; }
+}
+@media (max-width: 390px) {
+  .arrival-key { grid-template-columns: 1fr; }
+}
