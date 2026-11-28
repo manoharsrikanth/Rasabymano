@@ -8,7 +8,7 @@
   flex-wrap: wrap;
   column-gap: clamp(.9rem, 1.6vw, 1.5rem);
   row-gap: .35em;
-  font-size: clamp(1.5rem, 3.35vw, 3rem);
+  font-size: clamp(1.375rem, 2.5vw, 1.5rem);
   line-height: 1.15;
 }
 .site-header nav a { white-space: nowrap; }
